@@ -13,4 +13,4 @@
 | 7 | 2026-12-06 | Chemipal | Business Development Operations Coordinator | https://www.linkedin.com/jobs/view/4475569078/ | ללא דרישה (תואר חובה) | - | נמצאה | נתניה, On-site |
 | 8 | 2026-12-06 | C-nergia 2020 | Project & Business Development Associate | https://www.linkedin.com/jobs/view/4492348388/ | ללא דרישה (ניסיון באנרגיה/תשתיות/נדל"ן - יתרון) | - | נמצאה | חוף הכרמל |
 | 9 | 2026-12-06 | UR Tech Jobs | Project Integration & Service Coordinator | https://www.linkedin.com/jobs/view/4448563772/ | ללא דרישה (ניסיון - יתרון) | - | נמצאה | אשקלון, On-site. כנראה חברת השמה |
-| 10 | 2026-12-06 | IAI - התעשייה האווירית | כלכלן/ית פרויקטים | https://www.linkedin.com/jobs/view/4410817046/ | "אפשרי גם ללא ניסיון" | - | נמצאה | לוד, On-site. דורש תואר בכלכלה/מנהל עסקים - לבדוק אם מדעי המחשב וניהול נחשב |
+| 10 | 2026-12-06 | IAI - התעשייה האווירית | כלכלן/ית פרויקטים | https://www.linkedin.com/jobs/view/4410817046/ | "אפשרי גם ללא ניסיון" | - | נמצאה | לוד, On-site. דורש תואר בכלכלה/מנהל עסקים (לא פוסל - מדעי המחשב וניהול שווה ערך) |
