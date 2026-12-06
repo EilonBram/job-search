@@ -9,3 +9,8 @@
 | 3 | 2026-12-06 | DRS RADA Technologies | Engineering Project Manager | https://www.linkedin.com/jobs/view/4498161115/ | 2-5 שנים | - | נמצאה | בית שאן, On-site. דורש תואר הנדסה/תעשייה וניהול |
 | 4 | 2026-12-06 | DataSeeds.AI | Project Delivery Manager | https://www.linkedin.com/jobs/view/4475408190/ | 2-3 שנים | - | נמצאה | ת"א. ניהול ספקים ו-QA. קו"ח מותאמים מוכנים (Canva + Drive: Project Manager - DataSeeds.AI) |
 | 5 | 2026-12-06 | DriveNets | PMO - Hardware | https://www.linkedin.com/jobs/view/4486703414/ | לא צוין | - | נמצאה | רעננה. יש 7 קשרים בחברה |
+| 6 | 2026-12-06 | I.Sherman - Tailoring Integrated Solutions | Project Planner | https://www.linkedin.com/jobs/view/4461498425/ | ללא דרישה (ניסיון בכלים - יתרון) | - | נמצאה | עכו, On-site |
+| 7 | 2026-12-06 | Chemipal | Business Development Operations Coordinator | https://www.linkedin.com/jobs/view/4475569078/ | ללא דרישה (תואר חובה) | - | נמצאה | נתניה, On-site |
+| 8 | 2026-12-06 | C-nergia 2020 | Project & Business Development Associate | https://www.linkedin.com/jobs/view/4492348388/ | ללא דרישה (ניסיון באנרגיה/תשתיות/נדל"ן - יתרון) | - | נמצאה | חוף הכרמל |
+| 9 | 2026-12-06 | UR Tech Jobs | Project Integration & Service Coordinator | https://www.linkedin.com/jobs/view/4448563772/ | ללא דרישה (ניסיון - יתרון) | - | נמצאה | אשקלון, On-site. כנראה חברת השמה |
+| 10 | 2026-12-06 | IAI - התעשייה האווירית | כלכלן/ית פרויקטים | https://www.linkedin.com/jobs/view/4410817046/ | "אפשרי גם ללא ניסיון" | - | נמצאה | לוד, On-site. דורש תואר בכלכלה/מנהל עסקים - לבדוק אם מדעי המחשב וניהול נחשב |
