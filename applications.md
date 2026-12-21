@@ -56,3 +56,63 @@
 | 50 | 2026-12-20 | Elbit Systems | פלנר/ית תפ"י - לוחמה אלקטרונית | https://www.linkedin.com/jobs/view/4496470640/ | 2-3 שנים (גבולי) | - | קו"ח מוכנים | חולון. קו"ח כמו #48 |
 | 51 | 2026-12-20 | NESS | רכז/ת תפעול ואספקת קווי תקשורת (43112) | https://www.ness-tech.co.il/careers/ | 0-2 | - | קו"ח מוכנים | אזור השרון. קו"ח בעברית: Canva DAHeQayXDTA (תיקייה Project Manager - NESS), Drive project/NESS/רכז תפעול ואספקת קווי תקשורת/אילון ברם.pdf. נוסף כידע טכנולוגי: רשתות ותקשורת |
 | 52 | 2026-12-20 | NESS | מנהל/ת מוצר טכנולוגי (43074) | https://www.ness-tech.co.il/careers/ | שנה בניהול מוצר DATA (חובה, גבולי) | - | קו"ח מוכנים | ירושלים. לבקשת אילון למרות דרישת הניסיון. קו"ח בעברית: Canva DAHeSIAwE1Y (תיקייה Project Manager - NESS), Drive project/NESS/מנהל מוצר טכנולוגי/אילון ברם.pdf. נוסף כידע טכנולוגי: Data Modeling, Data Pipelines, הגדרת דרישות API, GCP/AWS |
+| 53 | 2026-12-21 | מדיטון רשת מרכזים רפואיים | רכז/ת פרויקטים טכנולוגי/ת ג'וניור | https://www.drushim.co.il/job/39325557/8bc6e098/ | עד שנה-שנתיים | - | נמצאה | פתח תקווה. Drushim + AllJobs 8887199. UAT, Salesforce/CRM יתרון |
+| 54 | 2026-12-21 | הראל ביטוח ופיננסים | רכז/ת פרויקטים ג'וניור למחלקת הגיוס | https://www.drushim.co.il/job/39371651/77406016/ | 1-2 שנים | - | נמצאה | רמת גן, הבורסה. Drushim. פרויקטי מיכון, Excel, כלי AI |
+| 55 | 2026-12-21 | QPOINT Technologies (לקוח: בנק מוביל) | אנליסט/ית אשראי / מנהל/ת פרויקטים | https://www.drushim.co.il/job/39339503/e9fff912/ | שנה | - | נמצאה | איירפורט סיטי. Drushim. כנראה אותה משרה כמו יונילינק (לוד) |
+| 56 | 2026-12-21 | יונילינק (לקוח: בנק מוביל) | אנליסט/ית עסקי / מנהל/ת פרויקטים | https://www.drushim.co.il/job/39219784/3fa58135/ | שנה | - | נמצאה | לוד. Drushim. כנראה אותה משרה כמו QPOINT |
+| 57 | 2026-12-21 | חסוי (חברת הפצה) | מנהל/ת פרויקטים לחברת הפצה | https://www.drushim.co.il/job/39180416/3970d60c/ | לא צוין | - | נמצאה | ראשון לציון. Drushim. תואר מערכות מידע/תעו"נ, AI |
+| 58 | 2026-12-21 | ONE BPO | רכז/ת פרויקטים ובקרה | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8755403 | שנה-שנתיים (יתרון) | - | נמצאה | חולון. AllJobs |
+| 59 | 2026-12-21 | Aviv AMCG | מהנדס/ת תעשייה וניהול לתפקיד PMO תהליכי | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8944064 | 1-2 שנים | - | נמצאה | כפר סבא. AllJobs. דורש תואר תעו"נ (לא פוסל) |
+| 60 | 2026-12-21 | סמינר הקיבוצים | איש/אשת מערכות ופרויקטים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8877010 | לא נדרש (יתרון) | - | נמצאה | תל אביב. AllJobs |
+| 61 | 2026-12-21 | חסוי (AllJobs) | מנהל/ת פרויקטים במערכות מידע | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8928621 | שנה (יתרון) | - | נמצאה | מיקום לא צוין. AllJobs. ERP/BI, ניתוח נתונים |
+| 62 | 2026-12-21 | חסוי (פרויקט המטרו) | PMO ספקים לפרויקט המטרו קו M2 (ג'וניור) | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8939429 | יתרון בלבד | - | נמצאה | תל אביב. AllJobs. בדיקת חשבונות ספקים, רכש |
+| 63 | 2026-12-21 | קבוצת שיכון ובינוי | PMO לפרויקט מגורים בירושלים | https://www.drushim.co.il/job/39455897/80cae9fe/ | ללא ניסיון | - | נמצאה | ירושלים. Drushim + AllJobs 8949282. Excel + MS Project |
+| 64 | 2026-12-21 | worki (לקוח: חברה טכנולוגית) | PMO לחברה טכנולוגית ביהוד | https://www.drushim.co.il/job/39323942/c45eda5f/ | ללא ניסיון | - | נמצאה | יהוד. Drushim. דורש תואר תעו"נ (לא פוסל). ייצור, FAI/EC |
+| 65 | 2026-12-21 | HRSR השמה באנרגיה | PMO בפרויקטי אנרגיה מתחדשת | https://www.drushim.co.il/job/39296677/19d54c8a/ | ללא ניסיון | - | נמצאה | כפר סבא. Drushim. דורש מהנדס תעו"נ (לא פוסל) |
+| 66 | 2026-12-21 | תרו תעשייה רוקחית | מנהל/ת פרויקטים הסמכת ספקים (זמני) | https://www.drushim.co.il/job/39369808/b3ce1fee/ | לא צוין | - | נמצאה | חיפה. Drushim. משרה זמנית. היכרות SAP |
+| 67 | 2026-12-21 | ד"ר פח וצבע | מנהל/ת תהליכים ופרויקטים | https://www.drushim.co.il/job/39248645/a7edf2f9/ | לא צוין | - | נמצאה | חולון. Drushim. דורש תואר תעו"נ (לא פוסל) |
+| 68 | 2026-12-21 | נירון מערכות | מנהל/ת פרויקטים | https://www.drushim.co.il/job/39307412/e6004080/ | 1-2 שנים | - | נמצאה | נתניה. Drushim. תהליכים הנדסיים, MS Project יתרון |
+| 69 | 2026-12-21 | מנורה מבטחים | מנהל/ת פרויקטי מטה | https://www.drushim.co.il/job/39212583/48beace2/ | לא צוין | - | נמצאה | רמת גן, הבורסה. Drushim. BI, Visio, הגדרת דרישות |
+| 70 | 2026-12-21 | מסלול חכם | מנהל/ת פרויקטים UX/UI (ג'וניור) | https://www.drushim.co.il/job/39230975/9f443e1e/ | 1-2 שנים | - | נמצאה | הרצליה פיתוח. Drushim. אתרי סחר |
+| 71 | 2026-12-21 | קבוצת ניסטק | הנדסאי/ת תעשייה וניהול מתחילים - רוצים לנהל? | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8873867 | מתחילים | - | נמצאה | פתח תקווה. AllJobs |
+| 72 | 2026-12-21 | קבוצת נובולוג (AML) | מנהלת פרויקטים מחקרים | https://www.drushim.co.il/job/39253167/680bb4fc/ | לא נדרש | - | נמצאה | הרצליה. Drushim. תואר במדעים, מחקרים קליניים יתרון |
+| 73 | 2026-12-21 | דנאל משאבי אנוש (לקוח: חברה ממשלתית) | PMO לחברה ממשלתית | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938530 | לא צוין | - | נמצאה | ראשון לציון. AllJobs. חוזים, ועדות מכרזים |
+| 74 | 2026-12-21 | דנאל משאבי אנוש (לקוח: חברה בינלאומית) | מנהל/ת פרויקט לקוח | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8928044 | לא צוין | - | נמצאה | באר יעקב. AllJobs |
+| 75 | 2026-12-21 | קוגול - טייר סנטר | מנהל/ת פרויקט הטמעת פריוריטי | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8893397 | לא צוין | - | נמצאה | קיסריה. AllJobs |
+| 76 | 2026-12-21 | חסוי (חברת אינטגרציה בתקשורת) | מנהל/ת פרויקטים טכנולוגיים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8909795 | לא צוין | - | נמצאה | פתח תקווה. AllJobs. אפיון, הטמעה, מענה למכרזים |
+| 77 | 2026-12-21 | אלעד מערכות (לקוח: ארגון פיננסי) | מנהל/ת פרויקטים טכנולוגיים בארגון פיננסי | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8905526 | לא צוין מספר | - | נמצאה | ירושלים, ללא היברידיות. AllJobs |
+| 78 | 2026-12-21 | ALLSTARSIT (לקוח: ארגון פיננסי) | מנהל/ת פרויקטים בדיגיטל | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8947662 | לא צוין מספר | - | נמצאה | מרכז (באתר: חיפה). AllJobs. UX/UI, QA |
+| 79 | 2026-12-21 | TSG IT | מנהל/ת מוצר ופרויקטים בתחום הדאטה | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8849360 | כשנתיים | - | נמצאה | תל אביב. AllJobs. Python, SQL |
+| 80 | 2026-12-21 | חסוי (AllJobs, אשקלון) | Technical Customer Success / Business Development (Presales) | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8750382 | לא צוין | - | נמצאה | אשקלון. AllJobs. ERP/IT/Presales |
+| 81 | 2026-12-21 | ברנקו וייס | מנהל/ת פרויקטים למחלקת לוגיסטיקה | https://www.drushim.co.il/job/39325177/8dac42e5/ | ניסיון בתפעול (חובה) | - | נמצאה | לוד + עבודת שטח. Drushim |
+| 82 | 2026-12-21 | Logica-IT (לקוח: ארגון ביטוח/פיננסים) | PMO אגפי | https://www.drushim.co.il/job/39368117/437b51fa/ | שנתיים | - | נמצאה | רמת גן, היברידי. Drushim. כנראה אותו לקוח כמו Peax |
+| 83 | 2026-12-21 | Peax talent | PMO לניהול ובקרת פרויקטים | https://www.drushim.co.il/job/39164874/f466dc18/ | שנתיים | - | נמצאה | רמת גן. Drushim + AllJobs 8949454. כנראה אותו לקוח כמו Logica |
+| 84 | 2026-12-21 | קבוצת CivilEng | PMO לחברה יזמית קבלנית | https://www.drushim.co.il/job/39366407/8739f43b/ | שנתיים | - | נמצאה | ירושלים. Drushim |
+| 85 | 2026-12-21 | עוז תוכנה | PMO בתחום מערכות מידע | https://www.drushim.co.il/job/39325101/e59ae245/ | שנתיים | - | נמצאה | מספר מקומות. Drushim + AllJobs 8932852 |
+| 86 | 2026-12-21 | Mertens – Malam Team | PMO (מערכת בנקאית/פיננסית) | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8880903 | שנתיים | - | נמצאה | מספר מקומות. AllJobs |
+| 87 | 2026-12-21 | Mertens – Malam Team | מנהל.ת פרויקטים דיגיטל | https://www.drushim.co.il/job/39437334/9f4a6d74/ | שנתיים | - | נמצאה | ירושלים. Drushim |
+| 88 | 2026-12-21 | Mertens – Malam Team | מנהל.ת פרויקטים ומנתח.ת מערכות דיגיטל (זמני) | https://www.drushim.co.il/job/39437353/bd0e0474/ | שנתיים | - | נמצאה | יקום. Drushim. API, SQL |
+| 89 | 2026-12-21 | Elad Software | מנהל/ת פרויקטים במערכות מידע | https://www.drushim.co.il/job/39363405/267922a2/ | שנתיים | - | נמצאה | ירושלים. Drushim. Jira/TFS |
+| 90 | 2026-12-21 | HMS - הלפרין יועצים | מנהל/ת פרויקטי ליבה בנקאית | https://www.drushim.co.il/job/39451755/deec2272/ | 2+ שנים | - | נמצאה | ראשון לציון. Drushim + AllJobs 8856854 |
+| 91 | 2026-12-21 | מנורה מבטחים | מנהל/ת פרויקטים - אגף ביטוח חיים ובריאות | https://www.drushim.co.il/job/39335969/0f847ded/ | שנתיים | - | נמצאה | רמת גן. Drushim. דורש תואר תעו"נ (לא פוסל) |
+| 92 | 2026-12-21 | מנורה מבטחים | מנהל.ת פרויקטים או"ש | https://www.drushim.co.il/job/39205648/e7350bfe/ | 2+ שנים (או"ש) | - | נמצאה | רמת גן. Drushim |
+| 93 | 2026-12-21 | שופרסל | מנהל/ת פרויקטים - אגף שרשרת אספקה | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8813086 | שנתיים | - | נמצאה | ראשון לציון. AllJobs |
+| 94 | 2026-12-21 | לוי שטרק זילברשטיין | PMO לפרויקט המטרו | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8943159 | שנתיים | - | נמצאה | חיפה. AllJobs |
+| 95 | 2026-12-21 | א.טייב הנדסה | PMO - הנדסאי תעשיה וניהול | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8868634 | שנתיים | - | נמצאה | מספר מקומות. AllJobs. MS Project, SAP |
+| 96 | 2026-12-21 | קבוצת גדיש | PMO לסניף צפון | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8920160 | שנתיים | - | נמצאה | צפון (לבדוק מיקום). AllJobs. בקרה תקציבית |
+| 97 | 2026-12-21 | חסוי (חברת הנדסה בכבישים) | PMO למחלקת הכספים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8945324 | שנתיים | - | נמצאה | מיקום לא צוין. AllJobs |
+| 98 | 2026-12-21 | Aviv AMCG | מהנדס/ת לוחות זמנים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8929785 | מעל שנה | - | נמצאה | קרית גת. AllJobs |
+| 99 | 2026-12-21 | קבוצת שיכון ובינוי (מנורה מערכות) | רפרנט/ית הנדסה לחטיבת התנועה | https://www.drushim.co.il/job/39456125/e64ffec3/ | שנתיים | - | נמצאה | יקנעם. Drushim + AllJobs 8949339. Priority |
+| 100 | 2026-12-21 | דינמיקה (סלקום) | אחראי/ת פרויקטים ותפעול רשת | https://www.drushim.co.il/job/39367566/e5a9ff37/ | שנתיים בתפקיד ניהולי | - | נמצאה | ראש העין + שטח. Drushim + AllJobs 8895242 |
+| 101 | 2026-12-21 | Partner | מנהל.ת פרויקטים חטיבת לקוחות עסקיים | https://www.drushim.co.il/job/39366977/c83c9f45/ | לא צוין מספר | - | נמצאה | ראש העין. Drushim. שונה ממשרה #11 |
+| 102 | 2026-12-21 | מידעטק | מנהל/ת פרוייקטים במערכות מידע (Priority) | https://www.drushim.co.il/job/39284992/c3a03cbd/ | שנתיים ERP | - | נמצאה | כל הארץ. Drushim. SQL |
+| 103 | 2026-12-21 | אלום - קוסטיקה | PMO | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8753068 | שנתיים | - | נמצאה | הרצליה. AllJobs. MS Project |
+| 104 | 2026-12-21 | Ingima | מנהל.ת פרויקטים לארגון מוביל | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8946183 | 2-3 שנים | - | נמצאה | תל אביב. AllJobs. גבולי |
+| 105 | 2026-12-21 | Startica | מנהל.ת פרוייקטים טכנולוגיים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8813638 | 2-3 שנים | - | נמצאה | AllJobs. גבולי |
+| 106 | 2026-12-21 | פיליפ מוריס | IT Junior Projects Lead | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8938262 | 2-3 שנים | - | נמצאה | תל אביב. AllJobs. SQL. גבולי |
+| 107 | 2026-12-21 | תבל מטרו | PMO מחלקתי - חטיבת ההפעלה | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8874197 | 2-3 שנים | - | נמצאה | פתח תקווה. AllJobs. גבולי |
+| 108 | 2026-12-21 | חסוי (חברת הנדסה בתשתיות) | PMO לחברת הנדסה בצפון | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8948128 | 2-3 שנים | - | נמצאה | חיפה. AllJobs. גבולי |
+| 109 | 2026-12-21 | לוי שטרק זילברשטיין | מנהל/ת אופרציה | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8709970 | 2-3 שנים | - | נמצאה | חיפה. AllJobs. גבולי |
+| 110 | 2026-12-21 | קבוצת שפיר | מהנדס/ת תעו"נ לתכנון, בקרה ושיפור תהליכים | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8911616 | 2-3 שנים | - | נמצאה | פתח תקווה. AllJobs. גבולי |
+| 111 | 2026-12-21 | מט-פרו | PMO לפרויקט המטרו | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8869305 | 2-5 שנים | - | נמצאה | הרצליה. AllJobs. גבולי |
+| 112 | 2026-12-21 | בזק | Presale Engineer - Virtualization & Cloud (2934) | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8794196 | ניסיון בענן/VMware | - | נמצאה | חולון. AllJobs |
