@@ -117,3 +117,7 @@
 | 111 | 2026-12-21 | מט-פרו | PMO לפרויקט המטרו | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8869305 | 2-5 שנים | - | נמצאה | הרצליה. AllJobs. גבולי |
 | 112 | 2026-12-21 | בזק | Presale Engineer - Virtualization & Cloud (2934) | https://www.alljobs.co.il/Search/UploadSingle.aspx?JobID=8794196 | ניסיון בענן/VMware | - | נמצאה | חולון. AllJobs |
 | 113 | 2026-12-21 | חברה מירושלים (ארגון פיננסי, שם לא ידוע; פנייה ממגייסת) | PMO בתחום פרויקטי AI | - (הודעה ממגייסת) | שנה-שנתיים כ-PMO | - | קו"ח מוכנים | ירושלים, היברידי (יום מהבית). קו"ח בעברית: Canva DAHeYybKOIg (תיקייה Project Manager - חברה מירושלים), Drive project/חברה מירושלים/Eilon Bram.pdf. הודגשה עבודה מול הנהלה בכירה (סמנכ"ל תפעול) באלטשולר. נוסף כידע: כלי AI ו-LLM. ניהול תקציבים לא נוסף (אין ניסיון) |
+
+## קורות חיים כלליים לפי תחום
+
+- **פיתוח עסקי - אנרגיה סולארית** (2026-12-24, עברית): Canva DAHepeDzdmk (תיקייה Business Development - אנרגיה סולארית), Drive: קורות חיים/business development/Eilon Bram.pdf. נוספו כהיכרות (ללמוד לפני ראיון): PV, אגירה, ROI/IRR, PPA, רגולציה בתחום החשמל, CRM.
